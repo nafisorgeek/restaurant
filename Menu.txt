@@ -8,3 +8,4 @@ Menu 2026
 3.Murgi : 300
 4.Goru : 400
 5.tehari : 120
+6.kabab : 70
