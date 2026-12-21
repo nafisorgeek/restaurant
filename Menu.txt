@@ -1,11 +1,10 @@
-Sultan's Dine
+sSultan's Dine
 
-
-
+0
 Menu 2026
-1. Kacchi : 500
+1. Kacchi : 330
 2.Biriyani : 200
 3.Murgi : 300
-4.Goru : 400
+4.Goru : 200
 5.tehari : 120
-6.kabab : 70
+6.kabab : 60
